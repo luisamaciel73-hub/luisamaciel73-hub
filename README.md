@@ -1,16 +1,22 @@
-## Hi there 👋
+# Olá, eu sou a Luisa 👋
 
-<!--
-**luisamaciel73-hub/luisamaciel73-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Ciência da Computação na UNIP (conclusão prevista para agosto de 2027) e Auxiliar de Suporte de TI na N4 Sistemas.
 
-Here are some ideas to get you started:
+Trabalho no dia a dia com telefonia IP/PABX, suporte a clientes, gestão de chamados no GLPI, monitoramento e acesso remoto. Também atuo com testes de software e documentação, e estou me desenvolvendo em Python, SQL e desenvolvimento web.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projeto em destaque
+
+**MedSinc** — plataforma web de plantões, vagas e finanças para profissionais e instituições de saúde, desenvolvida em grupo como TCC e aprovada com nota 9,5. Minha atuação foi em testes manuais e automatizados e na documentação do sistema.
+
+- Front-end: React, TypeScript e Vite
+- Back-end: Python/Flask, API REST e MySQL
+
+## Tecnologias e ferramentas
+
+Python · SQL · Java · MySQL · API REST · Linux · Windows · Excel · GLPI · PABX IP · SIP · Testes manuais · Testes automatizados · Documentação técnica
+
+## Contato
+
+- LinkedIn: https://www.linkedin.com/in/luisa-maciel-cesar-326b451a7
+- E-mail: luisamaciel73@gmail.com
+- Americana-SP, Brasil
