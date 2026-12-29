@@ -6,7 +6,7 @@ Trabalho no dia a dia com telefonia IP/PABX, suporte a clientes, gestão de cham
 
 ## Projeto em destaque
 
-**MedSinc** — plataforma web de plantões, vagas e finanças para profissionais e instituições de saúde, desenvolvida em grupo como TCC e aprovada com nota 9,5. Minha atuação foi em testes manuais e automatizados e na documentação do sistema.
+**MedSinc** — plataforma web de plantões, vagas e finanças para profissionais e instituições de saúde, desenvolvida em grupo como TCC e aprovada com nota 9,5. Minha atuação principal foi em testes manuais e automatizados e na documentação do sistema, com apoio às demais frentes do projeto.
 
 - Front-end: React, TypeScript e Vite
 - Back-end: Python/Flask, API REST e MySQL
